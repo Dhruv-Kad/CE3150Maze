@@ -10,19 +10,19 @@ Run around a maze, controlled by a joystick. Reach the treasure at the end.
 - [2/2]Menus
   - [X] Difficulty menu
   - [X] Main menu
-- [0/3] Statics
-  - [ ] Display choices
-  - [ ] Display instructions
+- [2/3] Statics
+  - [X] Display choices
+  - [X] Display instructions
   - [ ] Display winscreen
 
-*** "Render Function" [0/1]
-- [ ] Render current state of the maze
+*** "Render Function" [1/1]
+- [X] Render current state of the maze
 
 
 
-*** Maze Backend  [0/1]
-- [ ] Track state of the maze
+*** Maze Backend  [1/2]
+- [X] Track state of the maze
 - [ ] Compute movments
 
-*** Player movement [0/1]
- - [ ] Player movement 
+*** Player movement [1/1]
+ - [X] Player movement 
