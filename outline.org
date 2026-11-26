@@ -1,0 +1,22 @@
+* Maze game
+
+** Outline
+Run around a maze, controlled by a joystick. Reach the treasure at the end.
+
+
+** Needed functions
+
+*** Text Print functions
+- [0/2]Menus
+  - [ ] Difficulty menu
+  - [ ] Main menu
+- [0/3] Statics
+  - [ ] Display choices
+  - [ ] Display instructions
+  - [ ] Display winscreen
+
+*** "Render Function"
+
+**** Renders current state of maze
+
+
