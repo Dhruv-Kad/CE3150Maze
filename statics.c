@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "statics.h"
 void outmainmenu(){
 	printf("===================");
 	printf("\n");
@@ -10,7 +11,7 @@ void outmainmenu(){
 	printf("\n3. Difficulty");
 	printf("\n4. High score");
 	printf("\n5. Exit");
-	
+	printf("\n");
 }
 void outinstructions(){
     printf("================== ");
@@ -19,7 +20,11 @@ void outinstructions(){
     printf("\n");
 	printf("===================\n");
 	printf("\'Where-- where am I?\' \nThe moist air hits your face. You look around to realize that you've been snatched.\nSnatched out of your comfortable suburban existence into what appears to be a twisted imitation of an aztec temple, recreated underground. \nThere will be no mercy here, and you must escape. ");
-	printf("\n");
+	printf("\n\n");
+	printf("Find the treasure (T) to escape. You are P; walls are W.\n");
+	printf("Move with w (up), a (left), s (down), d (right), then Enter.\n");
+	printf("Guardians (J) wander the halls. If one catches you, you lose.\n");
+	printf("Type q during a game to give up and return to the menu.\n");
 }
 
 void outdiffmenu(){
@@ -34,14 +39,22 @@ void outdiffmenu(){
 	printf("\n");
 }
 
-int scoredisplay(char any){
+int scoredisplay(const int best[], int count){
+    int any = 0;
+    printf("===================\n");
+    printf("     High Scores (fewest moves)     ");
     printf("\n");
-    if(any - '0' == 0){
-        printf("No prevvious high scores");
+    printf("===================\n");
+    for(int i = 0; i < count; i++){
+        if(best[i] > 0){
+            printf("Difficulty %d: %d moves\n", i + 1, best[i]);
+            any = 1;
+        }
     }
-    printf("The last high score was %d", any);
-    printf("\n");
-    return 1;
+    if(!any){
+        printf("No previous high scores\n");
+    }
+    return any;
 }
 void choiceincrement(int *selectint){
     (*selectint)++;
@@ -56,3 +69,20 @@ void choicedecrement(int *selectint){
     printf("\n");
 }
 
+void outwinscreen(){
+	printf("===================\n");
+	printf("\n");
+	printf("     You Escaped!     ");
+	printf("\n");
+	printf("===================\n");
+	printf("You grab the treasure and climb back into the daylight.\n");
+}
+
+void outlosescreen(){
+	printf("===================\n");
+	printf("\n");
+	printf("     Caught!     ");
+	printf("\n");
+	printf("===================\n");
+	printf("A temple guardian drags you back into the dark.\n");
+}

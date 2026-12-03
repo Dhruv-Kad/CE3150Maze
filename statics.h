@@ -2,7 +2,7 @@
 #define STATICS_H
 void outmainmenu();
 
-int scoredisplay(char any);
+int scoredisplay(const int best[], int count);
 
 void choiceincrement(int *selectint);
 
@@ -13,6 +13,8 @@ void outinstructions();
 void outdiffmenu();
 
 void outwinscreen();
+
+void outlosescreen();
 
 
 #endif    

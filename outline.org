@@ -22,7 +22,7 @@ Run around a maze, controlled by a joystick. Reach the treasure at the end.
 
 *** Maze Backend  [1/2]
 - [X] Track state of the maze
-- [ ] Compute movments
+- [ ] Compute movments for moving obstacle
 
-*** Player movement [1/1]
- - [X] Player movement 
+*** Player movement [0/1]
+ - [ ] Player movement (UP DOWN LEFT RIGHT)
