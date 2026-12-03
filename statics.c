@@ -22,7 +22,7 @@ void outinstructions(){
 	printf("\'Where-- where am I?\' \nThe moist air hits your face. You look around to realize that you've been snatched.\nSnatched out of your comfortable suburban existence into what appears to be a twisted imitation of an aztec temple, recreated underground. \nThere will be no mercy here, and you must escape. ");
 	printf("\n\n");
 	printf("Find the treasure (T) to escape. You are P; walls are W.\n");
-	printf("Move with w (up), a (left), s (down), d (right), then Enter.\n");
+	printf("Move with  (up),  (left),  (down),  (right).\n");
 	printf("Guardians (J) wander the halls. If one catches you, you lose.\n");
 	printf("Type q during a game to give up and return to the menu.\n");
 }
